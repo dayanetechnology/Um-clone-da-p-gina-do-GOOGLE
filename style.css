@@ -1,0 +1,119 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+    background:#fff;
+}
+
+header{
+    display:flex;
+    justify-content:flex-end;
+    padding:20px 40px;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#444;
+    font-size:14px;
+}
+
+nav button{
+    background:#1976d2;
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+main{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.logo{
+    font-size:72px;
+    margin-bottom:35px;
+    font-weight:bold;
+}
+
+.azul{color:#4285F4;}
+.vermelho{color:#EA4335;}
+.amarelo{color:#FBBC05;}
+.verde{color:#34A853;}
+
+.pesquisa{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+
+.pesquisa input{
+    width:650px;
+    max-width:90%;
+    padding:16px 25px;
+    border:1px solid #dcdcdc;
+    border-radius:40px;
+    font-size:16px;
+    outline:none;
+}
+
+.pesquisa input:focus{
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+}
+
+.botoes{
+    margin-top:30px;
+}
+
+.botoes button{
+    margin:0 8px;
+    padding:12px 20px;
+    border:none;
+    background:#f2f2f2;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.botoes button:hover{
+    background:#e5e5e5;
+}
+
+footer{
+    background:#f2f2f2;
+    text-align:center;
+    padding:18px;
+    color:#666;
+}
+
+@media(max-width:768px){
+
+.logo{
+    font-size:50px;
+}
+
+.pesquisa input{
+    width:90%;
+}
+
+header{
+    padding:15px;
+}
+
+}
